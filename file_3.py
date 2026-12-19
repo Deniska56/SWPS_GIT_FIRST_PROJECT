@@ -1,0 +1,2 @@
+university = "SWPS"
+print(university)
