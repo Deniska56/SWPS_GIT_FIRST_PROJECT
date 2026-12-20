@@ -1,2 +1,3 @@
 age = 18
-print(age)
+place = "Warsaw"
+print(age , place)
